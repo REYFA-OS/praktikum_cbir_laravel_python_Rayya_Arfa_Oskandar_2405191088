@@ -1,0 +1,11 @@
+# Python
+python-cbir/venv/
+python-cbir/__pycache__/
+*.pyc
+
+# Laravel
+laravel-cbir/vendor/
+laravel-cbir/node_modules/
+laravel-cbir/.env
+laravel-cbir/public/storage
+laravel-cbir/storage/*.key
